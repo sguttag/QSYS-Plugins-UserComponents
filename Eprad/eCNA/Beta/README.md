@@ -80,7 +80,7 @@ The plugin contains up to 17 pages:
 
 <img width="754" height="1347" alt="image" src="https://github.com/user-attachments/assets/f19e6797-6375-41a5-8010-94cd311bd0e3" />
 
-<img width="638" height="704" alt="Screenshot 2026-08-22 at 11 34 22 AM" src="https://github.com/user-attachments/assets/5801aa18-8e22-4080-bb65-b08b1a72ad99" />
+<img width="1167" height="1127" alt="image" src="https://github.com/user-attachments/assets/74691f8d-81a1-4091-9255-db22799ff9fe" />
 
 <img width="1122" height="183" alt="Screenshot 2026-08-22 at 11 34 41 AM" src="https://github.com/user-attachments/assets/40a9d1c6-96a6-4028-9269-6c6c5705eba5" />
 
