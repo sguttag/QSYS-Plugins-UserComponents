@@ -60,6 +60,7 @@ The plugin contains up to 17 pages:
 
 - Added support for version 2 CPU boards.
 - Redesigned Macro and RDI pages.  Plugin will fetch Macro and RDI command names. (they can be refreshed from the Event Log page)
+- Updated Event Log page.
 - Internal stability fixes.
 
 ## Images 
@@ -87,7 +88,7 @@ The plugin contains up to 17 pages:
 
 ## Requirements
 
-- Q-SYS Designer 9.0 or higher (Primary development was on 9.13.1 LTS and checked on 9.4.8 LTS, 9.13.2 LTS, and 10.4.1)
+- Q-SYS Designer 9.0 or higher (Primary development was on 9.13.1 LTS and checked on 9.4.8 LTS, 9.13.2 LTS, and 10.5.1)
 - Q-SYS Core devices
 
 ## Support
