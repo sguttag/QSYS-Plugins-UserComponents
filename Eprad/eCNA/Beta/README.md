@@ -64,15 +64,15 @@ The plugin contains up to 17 pages:
 
 ## Images 
 
-<img width="802" height="763" alt="image" src="https://github.com/user-attachments/assets/0815f195-edf5-4d47-ad0b-dbe6a745e7b7" />
+<img width="953" height="758" alt="image" src="https://github.com/user-attachments/assets/afb9a25f-9d0e-456c-9b0f-9a2ee6bcc545" />
 
 <img width="799" height="933" alt="image" src="https://github.com/user-attachments/assets/0442da97-67ad-49a4-bf51-d21919a54859" />
 
 <img width="830" height="536" alt="image" src="https://github.com/user-attachments/assets/8a90502b-27dc-452f-a1f0-1d5764b592cf" />
 
-<img width="680" height="605" alt="image" src="https://github.com/user-attachments/assets/1971cd37-6e6b-485b-846b-3b0409da31ab" />
+<img width="955" height="853" alt="image" src="https://github.com/user-attachments/assets/6462581e-975d-4b24-9409-a8bc23e499ab" />
 
-<img width="686" height="377" alt="image" src="https://github.com/user-attachments/assets/30f1c185-70d3-472f-9145-68a21ffcabac" />
+<img width="954" height="515" alt="image" src="https://github.com/user-attachments/assets/52fa1b03-add9-4480-8c05-1abb0c5164e1" />
 
 <img width="683" height="783" alt="image" src="https://github.com/user-attachments/assets/b7c7d56e-e040-4a32-ac64-2267b376068c" />
 
