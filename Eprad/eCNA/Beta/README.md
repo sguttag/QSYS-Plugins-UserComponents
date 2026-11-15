@@ -70,6 +70,8 @@ The plugin contains up to 17 pages:
 
 <img width="830" height="536" alt="image" src="https://github.com/user-attachments/assets/8a90502b-27dc-452f-a1f0-1d5764b592cf" />
 
+<img width="804" height="603" alt="image" src="https://github.com/user-attachments/assets/ed75e8c4-4c04-49b3-b86f-5029e8f8e90d" />
+
 <img width="955" height="853" alt="image" src="https://github.com/user-attachments/assets/6462581e-975d-4b24-9409-a8bc23e499ab" />
 
 <img width="954" height="515" alt="image" src="https://github.com/user-attachments/assets/52fa1b03-add9-4480-8c05-1abb0c5164e1" />
