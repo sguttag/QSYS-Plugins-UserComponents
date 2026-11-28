@@ -12,9 +12,10 @@ The Eprad eCNA plugin is designed to aid in the integration of the Eprad eCNA li
 - **Macro Execution**: Provides for direct execution of any of the eCNA's Macros.
 - **RDI Execution**: Provides for the execution of any of the RDI (Remote Devices) command execution.
 - **Program Control and Monitoring**: The eCNA can run a traditional cinema automation program (step through a program one cue at a time).
-- **Eprad Dimmer Monitoring and Control**: As of version 1.2, the plugin can now monitor and control an Eprad QDC-400 type dimmer.
-- **Eprad nanoHost Monitoring**: As of version 1.3, the plugin can now monitor the Eprad nanoHost.
-- **Event Logging**: New in version 1.4, the plugin can now add make log entries into the Core's Event Logs (within Core Manager).
+- **Eprad Dimmer Monitoring and Control**: The plugin can monitor and control an Eprad QDC-400 type dimmer.
+- **Eprad nanoHost Monitoring**: The plugin can monitor the Eprad nanoHost.
+- **Event Logging**: The Plugin can make log entries into the Core's Event Logs (within Core Manager).
+- **Supports Version 1 and Version 2 CPUs** Version 2.0 and above support both Version 1 and Version 2 eCNA CPU features. 
 
 ## Pages
 
@@ -58,7 +59,7 @@ The plugin contains up to 17 pages:
 
 ## What's New in 2.0
 
-- Added support for version 2 CPU boards.
+- Added full support for version 2 CPU boards.  There can now be up to 100 Macros and 10 RDIs with up to 50-steps per RDI.
 - Redesigned Macro and RDI pages.  Plugin will fetch Macro and RDI command names. (they can be refreshed from the Event Log page)
 - Updated Event Log page.
 - Internal stability fixes.
